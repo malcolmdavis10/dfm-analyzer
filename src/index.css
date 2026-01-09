@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: #1a1a2e;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Analysis panel styles */
+.analysis-section {
+  border-left: 3px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.analysis-section.passed {
+  border-left-color: #00C853;
+}
+
+.analysis-section.warning {
+  border-left-color: #FFB74D;
+}
+
+.analysis-section.error {
+  border-left-color: #FF5252;
+}
+
+/* Tooltip styles */
+.tooltip {
+  @apply absolute z-50 px-3 py-2 text-sm text-white bg-gray-900 rounded-lg shadow-lg;
+  pointer-events: none;
+}
+
+/* Button hover effects */
+.toolbar-btn {
+  @apply p-2 rounded-lg transition-all duration-200;
+}
+
+.toolbar-btn:hover {
+  @apply bg-gray-100;
+}
+
+.toolbar-btn.active {
+  @apply bg-gray-200;
+}
